@@ -1,5 +1,7 @@
 # Formal Resolution Lower Bounds in Lean 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20757626.svg)](https://doi.org/10.5281/zenodo.20757626)
+
 This repository is a curated Lean 4 publication artifact for the `PvNP`
 resolution proof-complexity line. It is split from the private Quantyra/PvNP
 research workspace so the theorem surface is narrow, reproducible, and easy to
@@ -51,8 +53,9 @@ Run the audit surface:
 lake env lean lean/PvNP/Audit.lean
 ```
 
-## DOI Preparation
+## DOI
 
-This repository includes `.zenodo.json` and is ready for Zenodo activation. After
-Zenodo is enabled by the owner, create a version tag such as `v0.1.0` and publish
-the GitHub release to mint the DOI.
+Version `v0.1.0` is archived on Zenodo:
+
+- DOI: `10.5281/zenodo.20757626`
+- Release: `https://github.com/Quantyra/formal-resolution-lower-bounds/releases/tag/v0.1.0`
