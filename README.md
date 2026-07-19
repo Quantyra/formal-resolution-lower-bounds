@@ -53,6 +53,49 @@ Run the audit surface:
 lake env lean lean/PvNP/Audit.lean
 ```
 
+## Priority statement (documented-search based)
+
+In a documented search of proof-assistant libraries and repositories
+(2026-07-18, re-run 2026-07-19; memos on file in the program's planning
+records), we found no prior machine-checked resolution size lower bound for
+any formula family in any proof assistant published before this artifact's
+first public release (2026-06-19). We therefore believe, **as an
+absence-of-evidence statement based on that documented search — not as an
+established fact** — that these are the earliest kernel-verified resolution
+size lower bounds for Tseitin formulas by public release date.
+
+Mandatory context for this statement:
+
+- **Coverage limits**: the search's recorded gaps include an unavailable
+  Isabelle AFP full-text search, a partially-enumerated Rocq package index,
+  and English-language index bias; every negative finding is bounded by
+  them.
+- **Axiomatized statements exist and are disclosed**: two Lean repositories
+  contain resolution-lower-bound-*shaped* statements derived from declared
+  `axiom`s importing the classical theorems without modeling a resolution
+  proof system (`adrianioancozma/cubegraph`, whose own audit classifies 87
+  axioms and which axiomatizes Ben-Sasson-Wigderson itself, and
+  `gobbleyourdong/open_problems`'s `ResolutionBridge.lean`, "One axiom: the
+  Ben-Sasson-Wigderson theorem (cited, not re-proved)"). This artifact's
+  differentiator is that the resolution proof system is actually modeled and
+  the bounds are proved from standard axioms only, with pinned profiles.
+- **Name collisions**: "switching lemma" also names an unrelated
+  cryptographic PRP/PRF lemma with existing formalizations, and "Tseitin"
+  also names an unrelated semigroup recently formalized in Lean
+  (`b-mehta/Alien`); neither is prior art for this artifact.
+- This statement was adopted through the program's claim-boundary protocol
+  with the owner's explicit direction (2026-07-19); the searches must be
+  re-run before this wording is repeated in new venues.
+
+## Releases
+
+Version `v0.2.0` (2026-07-19) removes the inherited exploratory
+`native_decide` probe material from `PvNP.TseitinCNFData` (~2,550 lines,
+verified unreferenced by every publication-facing declaration): the
+repository now contains no `sorry`, no `admit`, and no `native_decide`
+anywhere, with the single named import axiom firewalled as documented in
+`INTEGRITY-CLAIMS.md`. Theorem surface unchanged.
+
 ## DOI
 
 Version `v0.1.0` is archived on Zenodo:
