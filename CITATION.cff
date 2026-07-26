@@ -6,8 +6,8 @@ authors:
   - family-names: Fredriksen
     given-names: Daniel
 doi: 10.5281/zenodo.20757626
-version: 0.2.0
-date-released: 2026-07-19
+version: 0.3.0
+date-released: 2026-07-26
 url: "https://github.com/Quantyra/formal-resolution-lower-bounds"
 repository-code: "https://github.com/Quantyra/formal-resolution-lower-bounds"
 license: Apache-2.0

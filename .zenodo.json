@@ -5,14 +5,16 @@
     { "name": "Fredriksen, Daniel" }
   ],
   "license": "Apache-2.0",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "keywords": [
     "Lean 4",
     "formal verification",
     "proof complexity",
     "resolution",
     "Tseitin formulas",
-    "lower bounds"
+    "lower bounds",
+    "DAG resolution",
+    "width-size tradeoff"
   ],
-  "description": "<p>A curated Lean 4 artifact for resolution proof-complexity lower bounds over explicit Tseitin families, including a non-vacuous DAG-resolution exponential-size lower-bound surface and a separate named-import boundary for classical expander-Tseitin resolution results.</p><p><strong>Non-claims:</strong> this artifact does not prove P != NP, P = NP, an NP or circuit lower bound, a Frege/PHP lower bound, or a general lower bound for all proof systems.</p>"
+  "description": "<p>(v0.3.0) Adds the local concrete K_n Tseitin DAG-resolution width/size kernel pins (S2238BSWTseitinWidthKernel): quadratic width lower bound (n/4)^2 for every DAG refutation when n &ge; 4, packaged with the unconditional size-from-width inequality and a non-vacuous existential witness. These pins package the already-proved DAG width and narrowing stack for the concrete family only.</p><p>Prior releases retain the explicit division-free logarithmic DAG-resolution size-growth capstone, the non-vacuous exponential-size surface, and the separate named-import boundary for classical expander-Tseitin resolution. Concept DOI 10.5281/zenodo.20757626.</p><p><strong>Non-claims:</strong> this artifact does not prove P != NP, P = NP, an NP or circuit lower bound, a Frege/PHP lower bound, a general lower bound for all proof systems, or a general BSW Section 5 source discharge beyond the concrete local family pins.</p>"
 }

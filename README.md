@@ -19,6 +19,12 @@ cite by release/DOI.
 - `PvNP.CNFResolution.DagNarrowsSqrt.dagSize_ge_exp_quarter_uncond`: the
   unconditional every-refutation exponential DAG-resolution size bound feeding
   the explicit capstone.
+- `PvNP.CNFResolution.S2238BSWTseitinWidthKernel.s2238_tseitinKn_dag_width_kernel_local`:
+  local concrete `K_n` Tseitin DAG-resolution width kernel
+  `(n/4)^2 ≤ refutationWidthDag r` for every refutation when `n ≥ 4`.
+- `PvNP.CNFResolution.S2238BSWTseitinWidthKernel.s2238_tseitinKn_dag_size_width_kernel_local`
+  and `..._nonvacuous`: package the local width kernel with the unconditional
+  size-from-width inequality, including a non-vacuous existential witness.
 - `PvNP.CNFResolution.resolution_expander_tseitin_explicit_exponential_size_lower_bound_modulo_import`:
   separate conditional/import-boundary theorem for expander-Tseitin resolution,
   true only modulo the named Urquhart/Ben-Sasson-Wigderson import axiom.
@@ -45,11 +51,14 @@ Build the main artifact:
 
 ```bash
 lake build PvNP.DagExpExplicit
+lake build PvNP.S2238BSWTseitinWidthKernel
 ```
 
 Run the audit surface:
 
 ```bash
+lake build PvNP.Audit
+# or:
 lake env lean lean/PvNP/Audit.lean
 ```
 
@@ -89,16 +98,29 @@ Mandatory context for this statement:
 
 ## Releases
 
+Version `v0.3.0` (release candidate, 2026-07-26) exports the local concrete
+`K_n` Tseitin DAG-resolution width/size kernel pins from private source
+commit `074b5cf` (`S2238BSWTseitinWidthKernel`). This is a local family pin
+over the already-proved DAG width and narrowing stack; it is not a general
+BSW source discharge and not a new exponential inversion theorem.
+
 Version `v0.2.0` (2026-07-19) removes the inherited exploratory
 `native_decide` probe material from `PvNP.TseitinCNFData` (~2,550 lines,
 verified unreferenced by every publication-facing declaration): the
 repository now contains no `sorry`, no `admit`, and no `native_decide`
 anywhere, with the single named import axiom firewalled as documented in
-`INTEGRITY-CLAIMS.md`. Theorem surface unchanged.
+`INTEGRITY-CLAIMS.md`.
 
 ## DOI
 
-Version `v0.1.0` is archived on Zenodo:
+Concept DOI (all versions):
 
 - DOI: `10.5281/zenodo.20757626`
+- Badge target: `https://doi.org/10.5281/zenodo.20757626`
+
+Version `v0.1.0` release:
+
 - Release: `https://github.com/Quantyra/formal-resolution-lower-bounds/releases/tag/v0.1.0`
+
+Version `v0.3.0` Zenodo version DOI is minted only after the tagged GitHub
+release is approved and published.
