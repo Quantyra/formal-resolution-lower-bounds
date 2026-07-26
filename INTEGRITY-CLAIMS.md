@@ -29,13 +29,13 @@ This repository does **not** establish or imply:
 No locally proven declaration above depends on `sorryAx`. The imported-boundary
 theorem is true only modulo the named Urquhart/Ben-Sasson-Wigderson import.
 
-As of `v0.3.0-rc` the repository still contains **no** `native_decide`
-anywhere: the inherited exploratory probe material in `PvNP.TseitinCNFData`
-(unreferenced by every publication-facing declaration; verified by dependency
-scan) was removed in `v0.2.0`. The publication-facing declarations above are
-pinned by `lean/PvNP/Audit.lean`; their trusted axiom profiles are exactly the
-rows in the table, and no declaration in the repository uses `sorry`, `admit`,
-or `native_decide`. The single declared axiom is the named
+As of `v0.3.0` the repository still contains **no** `native_decide` anywhere:
+the inherited exploratory probe material in `PvNP.TseitinCNFData` (unreferenced
+by every publication-facing declaration; verified by dependency scan) was
+removed in `v0.2.0`. The publication-facing declarations above are pinned by
+`lean/PvNP/Audit.lean`; their trusted axiom profiles are exactly the rows in
+the table, and no declaration in the repository uses `sorry`, `admit`, or
+`native_decide`. The single declared axiom is the named
 Urquhart/Ben-Sasson-Wigderson import listed above, firewalled to its one
 conditional consumer.
 

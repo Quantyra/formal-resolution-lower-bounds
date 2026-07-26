@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.3.0 (release candidate)
+## v0.3.0
 
 - Exported `PvNP.S2238BSWTseitinWidthKernel` from private source commit `074b5cf`.
 - Publication-facing pins:

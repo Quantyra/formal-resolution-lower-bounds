@@ -98,11 +98,11 @@ Mandatory context for this statement:
 
 ## Releases
 
-Version `v0.3.0` (release candidate, 2026-07-26) exports the local concrete
-`K_n` Tseitin DAG-resolution width/size kernel pins from private source
-commit `074b5cf` (`S2238BSWTseitinWidthKernel`). This is a local family pin
-over the already-proved DAG width and narrowing stack; it is not a general
-BSW source discharge and not a new exponential inversion theorem.
+Version `v0.3.0` (2026-07-26) exports the local concrete `K_n` Tseitin
+DAG-resolution width/size kernel pins from private source commit `074b5cf`
+(`S2238BSWTseitinWidthKernel`). This is a local family pin over the
+already-proved DAG width and narrowing stack; it is not a general BSW source
+discharge and not a new exponential inversion theorem.
 
 Version `v0.2.0` (2026-07-19) removes the inherited exploratory
 `native_decide` probe material from `PvNP.TseitinCNFData` (~2,550 lines,
@@ -122,5 +122,8 @@ Version `v0.1.0` release:
 
 - Release: `https://github.com/Quantyra/formal-resolution-lower-bounds/releases/tag/v0.1.0`
 
-Version `v0.3.0` Zenodo version DOI is minted only after the tagged GitHub
-release is approved and published.
+Version `v0.3.0` release:
+
+- Release: `https://github.com/Quantyra/formal-resolution-lower-bounds/releases/tag/v0.3.0`
+- Zenodo version DOI is recorded after auto-archive completes under concept
+  DOI `10.5281/zenodo.20757626`.
